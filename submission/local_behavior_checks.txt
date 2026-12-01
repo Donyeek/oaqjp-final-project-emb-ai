@@ -1,0 +1,10 @@
+test_blank_input (test_local_behavior.TestLocalBehavior.test_blank_input) ... ok
+test_http_400 (test_local_behavior.TestLocalBehavior.test_http_400) ... ok
+test_interface_and_blank_route (test_local_behavior.TestLocalBehavior.test_interface_and_blank_route) ... ok
+test_scores (test_local_behavior.TestLocalBehavior.test_scores) ... ok
+test_service_failure (test_local_behavior.TestLocalBehavior.test_service_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.057s
+
+OK
